@@ -1,5 +1,5 @@
-wheel==0.40.0
-dnspython==2.3.0
-requests==2.30.0
+wheel==0.46.2
+dnspython==2.6.1
+requests==2.32.4
 progress==1.6
 patool==1.12
